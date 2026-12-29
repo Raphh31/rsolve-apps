@@ -11,7 +11,7 @@
 
 | Appli | Pour quoi faire | Télécharger |
 |---|---|---|
-| **Rsolve Toolkit** | Diagnostiquer, réparer et sauvegarder un PC | <!-- toolkit:debut -->Bientôt<!-- toolkit:fin --> |
+| **Rsolve Toolkit** | Diagnostiquer, réparer et sauvegarder un PC | <!-- toolkit:debut -->[Télécharger 1.0.26](https://github.com/Raphh31/rsolve-apps/releases/download/toolkit-v1.0.26/RsolveToolkit.exe)<!-- toolkit:fin --> |
 | **Rsolve Convert** | Convertir, compresser et nettoyer ses fichiers sans les envoyer sur un site | <!-- convert:debut -->Bientôt<!-- convert:fin --> |
 
 Les versions précédentes sont dans les [releases](https://github.com/Raphh31/rsolve-apps/releases).
